@@ -6,7 +6,7 @@
 - **MSSV:** 2A202603358
 - **Lớp:** K5-L3/L4-Track 2
 - **Repo bài nộp:** https://github.com/Liemt0165/K5-L3L4-Track2-DAY19-NguyenThanhLiem-2A202603358-Lakehouse-AI-Data
-- **Commit được nộp:** `[Cập nhật hash commit cuối sau khi commit & push; commit nền trước khi làm bài: 928a42e]`
+- **Commit được nộp:** `9ac40f1` (`9ac40f10fe8bfa540cb08cb3af8e8d983cf73fd0` — commit code & log kiểm thử; commit kế tiếp cập nhật trường này trong báo cáo)
 - **Python, hệ điều hành và phiên bản dependency thực tế:**
   - Hệ điều hành: Windows (`win32`)
   - Python (`.venv`): `Python 3.12.7`
